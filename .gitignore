@@ -1,0 +1,7 @@
+# Provider details and keys
+.env
+/secrets/
+.local
+
+# Logs contain real model names
+*.log
